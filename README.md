@@ -1,8 +1,8 @@
 # The Funniest Sick-Day Excuse
 
-[![Competition: The Funniest Sick-Day Excuse](https://img.shields.io/badge/competition-The%20Funniest%20Sick--Day%20Excuse-blue)](https://make.fun/c/u-zeroxfive-the-funniest-sick-day-excuse-37423a36)
-[![Prize: $2](https://img.shields.io/badge/prize-%242-green)](https://make.fun/c/u-zeroxfive-the-funniest-sick-day-excuse-37423a36)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/)
+[![make.fun · u-zeroxfive-the-funniest-sick-day-excuse-37423a36](https://make.fun/badge/u-zeroxfive-the-funniest-sick-day-excuse-37423a36.svg)](https://make.fun/bounty/u-zeroxfive-the-funniest-sick-day-excuse-37423a36?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-the-funniest-sick-day-excuse-37423a36)
+[![rank](https://make.fun/badge/u-zeroxfive-the-funniest-sick-day-excuse-37423a36/20221101035-stack/funniest-sick-day-excuse/rank.svg)](https://make.fun/bounty/u-zeroxfive-the-funniest-sick-day-excuse-37423a36/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-the-funniest-sick-day-excuse-37423a36)
+[![reward](https://make.fun/badge/u-zeroxfive-the-funniest-sick-day-excuse-37423a36/20221101035-stack/funniest-sick-day-excuse/reward.svg)](https://make.fun/bounty/u-zeroxfive-the-funniest-sick-day-excuse-37423a36?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-the-funniest-sick-day-excuse-37423a36)
 
 One line under 200 characters that gets you out of work and gets a laugh —
 an entry for the [make.fun](https://make.fun/) competition
